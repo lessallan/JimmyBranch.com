@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "files": [
+          "styles.css"
+        ],
+        "createdAt": "2026-11-28T19:14:16.609Z",
+        "reason": "Codex decision: Arial is intentionally limited to quiet body text and controls; Georgia supplies the photo album display character without external font requests."
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T19:14:16.627Z",
+        "reason": "Codex decision: computed Arial body text is intentional; Georgia is the album display face."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T19:14:16.644Z",
+        "reason": "Codex decision: the warm paper background is intentional for this family photo album and was visually reviewed at phone and desktop sizes."
+      }
+    ]
+  }
+}
