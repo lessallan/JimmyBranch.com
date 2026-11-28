@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 94">
+  <path fill="#0d4b65" d="M16 2h178l14 14v62l-14 14H16L2 78V16z"/>
+  <path fill="#fbf4e6" d="M19 7h172l12 12v56l-12 12H19L7 75V19z"/>
+  <path fill="#a42b31" d="M13 59h184v13l-9 9H22l-9-9z"/>
+  <path fill="#0d4b65" d="M57 22a12 12 0 0 0-14 16L29 52a4 4 0 0 0 6 6l14-14a12 12 0 0 0 16-14l-8 8-7-7z" transform="translate(0 -4)"/>
+  <text x="76" y="50" fill="#0d4b65" font-family="Georgia, Times New Roman, serif" font-size="31" font-style="italic" font-weight="700">Jimmy</text>
+  <text x="106" y="75" fill="#fbf4e6" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" text-anchor="middle">CAN FIX IT</text>
+</svg>

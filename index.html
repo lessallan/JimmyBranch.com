@@ -3,16 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jimmy Branch offers golf cart, small-engine, trailer, and outboard repair, apartment maintenance, and website design.">
-  <title>Jimmy Branch | Repair Services &amp; Résumé</title>
+  <meta name="description" content="Jimmy Branch repairs small engines and gas and electric golf carts in Panama City and throughout Bay County, Florida. See example prices and request an estimate.">
+  <title>Panama City Small Engine &amp; Golf Cart Repair | Jimmy Branch</title>
+  <link rel="canonical" href="https://jimmybranch.com/">
   <link rel="stylesheet" href="styles.css">
+  <script src="golf-cart-guide.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Small engine and golf cart repair",
+      "url": "https://jimmybranch.com/",
+      "provider": {
+        "@type": "Person",
+        "name": "Jimmy Branch",
+        "telephone": "+18508900494"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Bay County, Florida"
+      }
+    }
+  </script>
 </head>
 <body>
   <header class="site-header">
     <nav class="wrap navigation" aria-label="Main navigation">
-      <a class="wordmark" href="index.html">Jimmy Branch</a>
+      <a class="wordmark" href="index.html">
+        <img src="assets/jimmy-can-fix-it.svg" alt="Jimmy Can Fix It" width="168" height="75">
+      </a>
       <div class="nav-links">
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#maintenance">Cart guide</a>
+        <a href="#websites">Websites</a>
         <a href="resume.html">Résumé</a>
         <a href="#contact">Contact</a>
       </div>
@@ -21,30 +45,189 @@
 
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <div class="wrap">
-        <h1 id="page-title">Repair &amp;<br>maintenance<span>.</span></h1>
-        <p>I’m Jimmy Branch. I repair golf carts, small engines, trailers, and outboard motors. I also handle apartment maintenance and design websites.</p>
-        <div class="actions">
-          <a class="button primary" href="#contact">Request service</a>
-          <a class="button secondary" href="resume.html">View résumé</a>
+      <div class="wrap hero-layout">
+        <div>
+          <p class="hero-location"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> Panama City &amp; Bay County, FL</p>
+          <h1 id="page-title">Small engine &amp;<br>golf cart repair<span>.</span></h1>
+          <p>I’m Jimmy Branch. I repair chainsaws, leaf blowers, pressure washers, generators, and gas and electric golf carts.</p>
+          <div class="actions">
+            <a class="button primary" href="#contact">Request an estimate</a>
+            <a class="button secondary" href="#maintenance">Check my golf cart</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="assets/golf-cart-hero.webp" width="1400" height="1050"
+          alt="Red Club Car golf cart parked near colorful street murals" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="wrap section" id="maintenance" aria-labelledby="cart-guide-title">
+      <div class="cart-guide-layout">
+        <header class="cart-guide-intro">
+          <h2 id="cart-guide-title"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg> Golf cart calculator</h2>
+          <p>Pick your cart and tell me how often you drive it to see what to check and when to plan service.</p>
+        </header>
+        <form id="cart-guide" class="cart-guide" hidden>
+          <label>Cart make and model
+            <select name="cart">
+              <option value="other">Other or unsure</option>
+              <optgroup label="Club Car" data-manual="https://manuals.clubcar.com/en-US/Search/TokenSearch">
+                <option value="onward">Club Car Onward</option>
+                <option value="precedent">Club Car Precedent</option>
+                <option value="tempo">Club Car Tempo</option>
+                <option value="ds">Club Car DS</option>
+                <option value="club-car">Other Club Car</option>
+              </optgroup>
+              <optgroup label="E-Z-GO" data-manual="https://ezgo.txtsv.com/personal/owners/owners-manuals">
+                <option value="txt">E-Z-GO TXT / Freedom TXT</option>
+                <option value="rxv">E-Z-GO RXV</option>
+                <option value="valor">E-Z-GO Valor</option>
+                <option value="express">E-Z-GO Express</option>
+                <option value="liberty">E-Z-GO Liberty</option>
+                <option value="ez-go">Other E-Z-GO</option>
+              </optgroup>
+              <optgroup label="Yamaha" data-manual="https://global.yamaha-motor.com/business/golfcar/aftersales/maintenance.html">
+                <option value="drive2">Yamaha Drive2</option>
+                <option value="drive">Yamaha Drive / G29</option>
+                <option value="g22">Yamaha G22</option>
+                <option value="yamaha">Yamaha two-seater</option>
+                <option value="yamaha-other">Other Yamaha</option>
+              </optgroup>
+            </select>
+          </label>
+          <label>Power type
+            <select name="power" required>
+              <option value="">Choose one</option>
+              <option value="gas">Gas</option>
+              <option value="electric">Electric</option>
+              <option value="unsure">Not sure</option>
+            </select>
+          </label>
+          <fieldset class="cart-usage">
+            <legend>Typical weekly use <span>(optional)</span></legend>
+            <div class="cart-usage-input">
+              <input name="usage" type="number" min="0" step="any" inputmode="decimal" aria-label="Weekly amount">
+              <select name="unit" aria-label="Weekly usage unit">
+                <option value="hours">Hours per week</option>
+                <option value="miles">Miles per week</option>
+              </select>
+            </div>
+          </fieldset>
+          <button class="button primary" type="submit">Show my maintenance guide</button>
+        </form>
+        <div id="cart-guide-result" class="cart-guide-result" tabindex="-1" hidden></div>
+        <div class="cart-symptoms">
+          <h3>What are you noticing?</h3>
+          <details open>
+            <summary>Loose steering, clunks, or uneven tire wear</summary>
+            <p>Bushings cushion the joints where suspension parts move. As they wear, extra movement can make the cart feel loose or cause a clunk over bumps. Tires, alignment, bearings, and steering parts can cause similar symptoms.</p>
+            <figure class="symptom-photo">
+              <img class="repair-photo" src="assets/worn-suspension-bushing.webp" width="720" height="480" alt="Cracks in a rubber suspension bushing around its metal sleeve" loading="lazy">
+              <figcaption>Illustration of a worn suspension bushing</figcaption>
+            </figure>
+          </details>
+          <details>
+            <summary>Weak braking or pulling when you brake</summary>
+            <p>Pay attention to whether the cart pulls only when braking and whether the pedal feels different. If braking or steering feels unreliable, park the cart and arrange an inspection.</p>
+          </details>
+          <details>
+            <summary>Sluggish acceleration or shorter range</summary>
+            <p>Note whether it happens on hills, with passengers, or even on level ground. For an electric cart, note whether it happens after a full charge. For gas carts, note whether the engine also runs rough or stalls.</p>
+          </details>
+          <a href="#contact">Request a Bay County inspection</a>
         </div>
       </div>
     </section>
 
-    <section class="wrap section" id="services" aria-labelledby="services-title">
-      <h2 id="services-title">What I can help with</h2>
+    <section class="wrap section ruled-section" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Small engines &amp; golf carts</h2>
       <div class="services">
         <article>
           <h3>Small engines &amp; equipment</h3>
-          <p>Small generators, pressure washers, and most equipment with a small gas engine. I also repair electric blowers.</p>
+          <p>I work on gas chainsaws, leaf blowers, pressure washers, and generators, plus electric leaf blowers. If your equipment won’t start, stalls, or runs rough, I can check what’s causing it. I also clean carburetors, change oil and filters, and replace belts on belt-driven gas equipment.</p>
+          <ul class="brand-logos" aria-label="Small engine brands I service" role="list">
+            <li><img src="assets/brands/honda.png" alt="Honda" loading="lazy"></li>
+            <li><img src="assets/brands/briggs-stratton.png" alt="Briggs &amp; Stratton" loading="lazy"></li>
+            <li><img src="assets/brands/stihl.png" alt="STIHL" loading="lazy"></li>
+            <li><img src="assets/brands/husqvarna.png" alt="Husqvarna" loading="lazy"></li>
+          </ul>
         </article>
         <article>
-          <h3>Golf carts</h3>
-          <p>Bushing and bearing replacement, tire rotations, and electrical troubleshooting and repair.</p>
+          <h3>Gas &amp; electric golf carts</h3>
+          <p>Get your cart checked if it pulls to one side, steers erratically, brakes poorly, clicks or bangs while driving, or feels sluggish. I handle bushing and bearing replacement, tire rotations, and electrical troubleshooting.</p>
+          <ul class="brand-logos" aria-label="Golf cart brands I service" role="list">
+            <li><img src="assets/brands/club-car.png" alt="Club Car" loading="lazy"></li>
+            <li><img src="assets/brands/ez-go.png" alt="E-Z-GO" loading="lazy"></li>
+            <li><img src="assets/brands/yamaha.png" alt="Yamaha" loading="lazy"></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section ruled-section service-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="service-section-intro">
+        <h2 id="pricing-title">Repair pricing</h2>
+        <p>I usually quote the repair before I start. Local travel for an assessment is usually included in the repair price. I confirm parts prices with you and collect payment for parts before ordering.</p>
+        <a class="button secondary" href="#contact">Request an estimate</a>
+      </div>
+      <dl class="service-rates">
+        <div>
+          <dt>Typical labor rate</dt>
+          <dd class="rate">$25 per hour</dd>
+        </div>
+        <div>
+          <dt>Carburetor cleaning</dt>
+          <dd class="rate">About $150</dd>
+        </div>
+        <div>
+          <dt>Oil change &amp; air filter</dt>
+          <dd class="rate">From $75</dd>
+          <dd class="rate-note">Includes oil and a basic air filter for a small engine. Larger engines may cost more.</dd>
+        </div>
+        <div>
+          <dt>Belt replacement</dt>
+          <dd class="rate">By quote</dd>
+          <dd class="rate-note">Price depends on the belt your equipment uses.</dd>
+        </div>
+        <div>
+          <dt>Golf cart bushings</dt>
+          <dd class="rate">By quote</dd>
+          <dd class="rate-note">I inspect the cart before pricing the work.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="wrap section ruled-section service-section" aria-labelledby="maintenance-title">
+      <div class="service-section-intro">
+        <h2 id="maintenance-title">Service intervals</h2>
+        <p>Follow the schedule for your exact model and year. When the manual gives a time and an hour limit, use whichever comes first.</p>
+        <a class="button secondary" href="#contact">Ask what service is due</a>
+      </div>
+      <div class="service-schedules">
+        <article>
+          <h3><a href="https://cdn.powerequipment.honda.com/engines/pdf/manuals/00X37ZEE6000.pdf#page=7">Honda GX160 &amp; GX200</a></h3>
+          <p>Change the oil at <strong>1 month or 20 hours</strong>, then every <strong>6 months or 100 hours</strong>. Check the oil level before each use.</p>
         </article>
         <article>
-          <h3>Trailers &amp; hitches</h3>
-          <p>Trailer and hitch repairs, including wiring, lights, and other electrical issues.</p>
+          <h3><a href="https://www.briggsandstratton.com/en-us/support/faqs/lawn-mower-oil-change">Briggs &amp; Stratton mower engines</a></h3>
+          <p>For models with scheduled oil changes, change the oil at <strong>5 hours</strong>, then every <strong>50 hours or once a year</strong>. For Just Check &amp; Add engines, follow the oil level checks in your manual.</p>
+        </article>
+        <article>
+          <h3><a href="https://www.clubcar.com/en-us/personal/maintenance-gas">Club Car Onward gas</a></h3>
+          <p>Change the oil and filter at <strong>100 hours</strong>, then every <strong>200 hours or once a year</strong>. Check the oil level and tire pressure monthly.</p>
+        </article>
+        <article>
+          <h3><a href="https://www.clubcar.com/en-us/personal/maintenance-electric">Club Car Onward electric</a></h3>
+          <p>Check tire pressure <strong>every 30 days</strong>. Check flooded lead-acid battery water levels monthly under average use and more often with heavy use. For lithium models, follow the battery manual.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section ruled-section" aria-labelledby="other-services-title">
+      <h2 id="other-services-title">Other services</h2>
+      <div class="services">
+        <article>
+          <h3>Trailer maintenance</h3>
+          <p>Trailer welding, wheel bearing service, leaf spring replacement, and electrical repairs for wiring and lights.</p>
         </article>
         <article>
           <h3>Outboard motors</h3>
@@ -54,14 +237,30 @@
           <h3>Small welding jobs</h3>
           <p>Send me a photo and a description of what needs welding so I can see whether I can take on the job.</p>
         </article>
-        <article>
-          <h3>Apartment maintenance</h3>
-          <p>Maintenance work for apartments and rental properties.</p>
-        </article>
-        <article>
-          <h3>Website design</h3>
-          <p>I design and build websites. JimmyBranch.com is an example of my work.</p>
-        </article>
+      </div>
+    </section>
+
+    <section class="website-services" id="websites" aria-labelledby="websites-title">
+      <div class="wrap section service-section">
+        <div class="service-section-intro">
+          <h2 id="websites-title">Website design</h2>
+          <p>I build websites for small businesses. JimmyBranch.com is an example of my work.</p>
+          <a class="button primary" href="mailto:jbranch1220@gmail.com?subject=Website%20project">Email Jimmy about a website</a>
+        </div>
+        <div class="service-schedules">
+          <article>
+            <h3>Move your WordPress site for $500</h3>
+            <p>I can rebuild an existing WordPress or other CMS site as a static website. Static pages can be hosted directly without running a database or maintaining CMS plugins.</p>
+          </article>
+          <article>
+            <h3>Get a new website in less than a day</h3>
+            <p>I can build a simple site in less than a day once I have your business details, photos, and the pages you need.</p>
+          </article>
+          <article>
+            <h3>SEO &amp; AEO</h3>
+            <p>I use search engine optimization (SEO) and answer engine optimization (AEO) to organize your site around what customers search for and answer their common questions clearly.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -78,11 +277,12 @@
     </section>
 
     <section class="wrap section" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Get in touch</h2>
-      <p>Call or email about a repair, a project, or a job opportunity. For repairs, tell me where you’re located, what equipment you have, and what’s going wrong. A photo and the make and model help.</p>
+      <h2 id="contact-title">Request a Bay County repair estimate</h2>
+      <p>My repair service area is Bay County, Florida, including Panama City. For an estimate, call or email with your location, the equipment make and model, and what’s going wrong. A photo helps.</p>
       <div class="actions">
         <a class="button primary" href="tel:+18508900494">Call 850-890-0494</a>
         <a class="button secondary" href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a>
+        <a class="button secondary" href="assets/jimmy-branch.vcf" download>Download vCard</a>
       </div>
     </section>
   </main>
