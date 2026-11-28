@@ -208,3 +208,16 @@ h3 { margin-bottom: .55rem; font-size: 1.2rem; }
 .website-services + .experience { background: transparent; }
 .experience p + p { margin-top: .75rem; }
 footer { padding-block: 1.2rem; border-top: 1px solid var(--line); }
+
+.repair-request {
+  background: var(--ink);
+  color: var(--cream, #fbf4e6);
+}
+.repair-request .primary:focus-visible { outline-color: var(--cream, #fbf4e6); }
+.repair-request .section { padding-block: clamp(2.5rem, 7vw, 5rem); }
+.repair-request p { max-width: 42rem; }
+.repair-request .repair-contact { margin-top: 1.5rem; font-size: .9rem; }
+.repair-thanks { min-height: 65vh; }
+.repair-thanks .wrap { position: relative; }
+.repair-thanks h1 { max-width: 16ch; }
+.repair-thanks p { max-width: 38rem; }
