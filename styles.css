@@ -18,6 +18,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .nav-links { gap: .35rem 1.2rem; }
 .navigation a { text-decoration: none; }
 .navigation a:hover { text-decoration: underline; }
+.navigation .nav-contact { padding: .5rem 1rem; min-height: 2.5rem; }
 .wordmark { max-width: 100%; }
 .wordmark img { display: block; width: 14rem; max-width: 100%; height: auto; }
 
