@@ -284,10 +284,29 @@
         <div class="actions">
           <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdYbB7K2NsHUsqzSMJDIR-45zJQxy8ggEjEah-xWuty12dFow/viewform">Open the repair request form</a>
         </div>
-        <p class="repair-contact">Other ways to reach Jimmy · <a href="tel:+18508900494">850-890-0494</a> · <a href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a> · <a href="assets/jimmy-branch.vcf" download>Save contact</a></p>
+        <p class="repair-contact">
+          <svg class="repair-contact-arrow" aria-hidden="true" viewBox="0 0 300 153">
+            <path d="M284 13C249 78 165 113 55 113V99L10 124L55 149V135C180 135 273 83 284 13Z" fill="#e83e37" stroke="#ffecc9" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+          Other ways to reach Jimmy · <a href="tel:+18508900494">850-890-0494</a> · <a href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a> · <a href="assets/jimmy-branch.vcf" download>Save contact</a>
+        </p>
       </div>
     </section>
   </main>
   <footer class="wrap">Jimmy Branch</footer>
+  <script>
+    const contactSection = document.querySelector("#contact");
+    const contactNavLink = document.querySelector(".nav-contact");
+
+    contactNavLink.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      contactSection.classList.add("show-contact-arrow");
+    });
+
+    const contactObserver = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) contactSection.classList.remove("show-contact-arrow");
+    });
+    contactObserver.observe(contactSection);
+  </script>
 </body>
 </html>
