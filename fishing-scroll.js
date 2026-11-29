@@ -32,7 +32,8 @@
     const boatTop = bounds.top + bounds.height * .38;
     const viewportHeight = document.documentElement.clientHeight;
     const progress = clamp(1 - boatTop / viewportHeight);
-    const atTop = boatTop <= 1 && boatTop >= -bounds.height * .26 && !payingOut;
+    const catchZone = Math.min(72, viewportHeight * .1);
+    const atTop = boatTop <= catchZone && boatTop >= -bounds.height * .26 && !payingOut;
     if (atTop) catchStart ??= now;
     else catchStart = null;
 
@@ -49,7 +50,7 @@
 
     const cast = ease(progress / .18);
     const retrieve = clamp((progress - .18) / .82);
-    const lift = catchStart === null ? 0 : ease((now - catchStart) / 340);
+    const lift = catchStart === null ? 0 : ease((now - catchStart) / 260);
     const twitch = Math.sin(retrieve * 36) * (1 - lift);
     const tipX = handX + mix(-28, 58, cast) + 19 * payout - 26 * lift;
     const tipY = handY + mix(-43, -22, cast) + 10 * payout - 18 * lift + 2 * twitch;
