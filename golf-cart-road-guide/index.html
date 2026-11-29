@@ -24,6 +24,15 @@
     .road-guide-copy li + li { margin-top: .45rem; }
     .road-guide-jump { margin: 1rem 0 0; padding: 0; list-style: none; }
     .road-guide-jump a { display: inline-block; padding: .45rem .7rem; }
+    .road-map { max-width: 27.5rem; margin: 1.25rem 0; }
+    .road-map img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: .75rem;
+    }
+    .road-map figcaption { margin-top: .65rem; }
   </style>
 </head>
 <body>
@@ -66,6 +75,7 @@
         <div class="road-guide-copy">
           <h2 id="route-title">Check your route</h2>
           <p>Start with your vehicle type. Then use the official maps to check which jurisdiction each road segment is in. Confirm the exact crossing with the responsible road agency when its status is unclear, and follow posted signs.</p>
+          <p>The maps pin visitor landmarks and highlight selected golf cart segments. Check the official city links and posted signs for streets and crossings outside those highlights.</p>
           <p>Sources reviewed <time datetime="2026-11-29">November 29, 2026</time>.</p>
         </div>
         <nav aria-label="Jump to road rules by area">
@@ -119,6 +129,15 @@
         <div class="road-guide-copy">
           <p><strong>Golf carts.</strong> Use the city map to check the specific street or alley within an approved neighborhood. Designated areas include parts of The Cove, St. Andrews, Downtown, and SweetBay. The city requires golf cart operators to have a valid driver’s license.</p>
           <p><strong>Crossings.</strong> Panama City reports that it has no approved golf cart crossings of state or county roads. Its examples of restricted roads include 15th Street (US 98), 23rd Street, and US 231.</p>
+          <figure class="road-map">
+            <img src="maps/panama-city.svg" width="640" height="610" loading="lazy"
+              alt="St. Andrews aerial map with Oaks by the Bay Park pinned. Selected local streets are green. Red follows Beck Avenue and the US 98 bend. Local West 15th Street west of Beck is uncolored.">
+            <figcaption>
+              Visiting St. Andrews? The pin marks Oaks by the Bay Park near the marina. For golf cart travel, check the city’s designated-street map. Beck Avenue is among the city’s listed restricted roads.
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Oaks+by+the+Bay+Park%2C+Panama+City%2C+FL">Open the landmark in Google Maps</a>.
+              Aerial imagery by USGS and USDA NAIP. <a href="https://www.openstreetmap.org/copyright">Road data © OpenStreetMap contributors</a>.
+            </figcaption>
+          </figure>
           <p><a href="https://www.panamacity.gov/ImageRepository/Document?documentId=10072">Panama City designated-street map</a> · <a href="https://panamacity.gov/830/Golf-Cart-Operations">Panama City golf cart operations and rules</a></p>
         </div>
       </section>
@@ -132,6 +151,15 @@
             <li>Highway 77 at 9th Street</li>
             <li>Highway 389 (12th Street) at Illinois Avenue</li>
           </ul>
+          <figure class="road-map">
+            <img src="maps/lynn-haven.svg" width="640" height="610" loading="lazy"
+              alt="Downtown Lynn Haven map with Sharon Sheffield Park pinned. Green local approaches and gold crossing markers appear at Highway 77 and 9th Street and at Highway 389 and Illinois Avenue.">
+            <figcaption>
+              Visiting Sharon Sheffield Park? The pin marks the park near Ohio Avenue. The city lists a golf cart crossing at Highway 77 and 9th Street, and another at Highway 389 and Illinois Avenue.
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Sharon+Sheffield+Park%2C+Lynn+Haven%2C+FL">Open the landmark in Google Maps</a>.
+              Aerial imagery by USGS and USDA NAIP. <a href="https://www.openstreetmap.org/copyright">Road data © OpenStreetMap contributors</a>.
+            </figcaption>
+          </figure>
           <p><a href="https://www.cityoflynnhaven.gov/DocumentCenter/View/986/Golf-Cart-Map-updated-05-28-20-PDF">Lynn Haven golf cart map (PDF, May 2020)</a> · <a href="https://www.cityoflynnhaven.gov/280/City-Golf-Cart-Information">Lynn Haven current rules and designated crossings</a></p>
         </div>
       </section>
@@ -141,6 +169,15 @@
         <div class="road-guide-copy">
           <p><strong>Golf carts.</strong> The city lists roads with a posted limit above 25 mph and specific named streets as restricted in Code § 22-107. Check that section for the exact road and segment. Cross a listed road only at an officially designated and signed golf cart crossing.</p>
           <p><strong>LSVs.</strong> City guidance lists Panama City Beach Parkway (US 98 / Back Beach Road) and Hutchison Boulevard (Middle Beach Road) as prohibited for LSV travel. The city also lists roads posted above 35 mph as off-limits for travel along the road. For an exact intersection or crossing, contact Panama City Beach Police at <a href="tel:+18502335000">850-233-5000</a>.</p>
+          <figure class="road-map">
+            <img src="maps/panama-city-beach.svg" width="640" height="610" loading="lazy"
+              alt="Pier Park area map with Russell-Fields City Pier pinned and parts of Front Beach Road, Powell Adams Road, and US 98 in red. Green segments are pending city confirmation.">
+            <figcaption>
+              Heading to Pier Park or the beach? The pin marks Russell-Fields City Pier, across Front Beach Road from Pier Park. For rental carts, check whether yours is registered as an LSV. LSVs cannot travel along Back Beach Road (US 98) or Middle Beach Road (Hutchison Boulevard).
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Russell-Fields+City+Pier%2C+Panama+City+Beach%2C+FL">Open the landmark in Google Maps</a>.
+              Aerial imagery by USGS and USDA NAIP. <a href="https://www.openstreetmap.org/copyright">Road data © OpenStreetMap contributors</a>.
+            </figcaption>
+          </figure>
           <p><a href="https://www.pcbfl.gov/242/City-Limits-Identification">Panama City Beach city limits map and address lookup</a> · <a href="https://library.municode.com/fl/panama_city_beach/codes/code_of_ordinances?nodeId=COOR_CH22TRMOVE">City traffic code, Chapter 22</a> · <a href="https://www.pcbfl.gov/183/Low-Speed-Vehicles-LSVs">City LSV restrictions</a></p>
         </div>
       </section>
