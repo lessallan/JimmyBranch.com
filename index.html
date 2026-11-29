@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="styles.css">
   <script src="golf-cart-guide.js" defer></script>
+  <script src="fishing-scroll.js" defer></script>
+  <script src="oil-scroll.js" defer></script>
   <script src="tire-waddle.js" defer></script>
   <script type="application/ld+json">
     {
@@ -181,8 +183,17 @@
         <h2 id="pricing-title">Repair pricing</h2>
         <p>I usually quote the repair before I start. Local travel for an assessment is usually included in the repair price. I confirm parts prices with you and collect payment for parts before ordering.</p>
         <a class="button secondary" href="#contact">Request an estimate</a>
-        <img class="service-spark-plug" src="assets/sleeping-spark-plug.webp" width="768" height="512"
-          alt="A cartoon spark plug tucked under a navy shop rag beside a deep socket" loading="lazy">
+        <div class="service-spark-plug">
+          <img src="assets/sleeping-spark-plug.webp" width="768" height="512"
+            alt="A cartoon spark plug tucked under a navy shop rag beside a deep socket" loading="lazy">
+          <svg class="spark-plug-flicker" viewBox="0 0 366 244" aria-hidden="true">
+            <g transform="translate(63 193) scale(2)">
+              <path d="M0 0l-4 2 1.5 2-4.5 3M-2-1l-5-.8M-.6 2l-.5 4"
+                fill="none" stroke="#c44f1e" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle r="1" fill="#fff0d3"/>
+            </g>
+          </svg>
+        </div>
       </div>
       <dl class="service-rates">
         <div>
@@ -216,7 +227,35 @@
         <h2 id="maintenance-title">Service intervals</h2>
         <p>Follow the schedule for your exact model and year. When the manual gives a time and an hour limit, use whichever comes first.</p>
         <a class="button secondary" href="#contact">Ask what service is due</a>
-        <img class="service-oil" src="assets/service-intervals-oil.svg" width="340" height="151" alt="" loading="lazy">
+        <svg class="service-oil" aria-hidden="true" viewBox="0 -5 340 151">
+          <g class="oil-can">
+            <g transform="translate(0 -8) scale(1.55)">
+              <path d="M54 26h16v11H54z" fill="#f47745" stroke="#16385f" stroke-width="2.5" transform="rotate(32 37 30)"/>
+              <g transform="rotate(32 37 30)" stroke="#16385f" stroke-width="2.5" stroke-linejoin="round">
+                <path d="M10 18h37l13 9v20H10z" fill="#fff0d2"/>
+                <path d="M11 18h36l12 9H11z" fill="#f47745"/>
+                <path d="M19 18v-7h22v7" fill="none" stroke="#16385f" stroke-width="3"/>
+                <path d="M11 45h48" fill="none" stroke="#f47745"/>
+                <text x="35" y="39" text-anchor="middle" fill="#16385f" stroke="none" font-family="Arial, sans-serif" font-size="10" font-weight="900">10W-30</text>
+              </g>
+            </g>
+          </g>
+          <g class="oil-smile">
+            <path fill="#f47745" d="M113 61c0 0-5 7-4 11 1 3 6 4 8 1 2-3-4-12-4-12Z"/>
+            <path fill="#f47745" d="M133 79c-3 3-2 7 3 7 5 0 7-3 4-6-2-2-5-3-7-1Z"/>
+            <path fill="#f47745" d="M161 88c-4 3-3 8 3 9 6 1 13-2 13-6 0-5-10-7-16-3Z"/>
+            <path fill="#f47745" d="M230 83c-4 3-4 6 0 8 6 2 16-1 16-6 0-5-11-6-16-2Z"/>
+            <path fill="#f47745" d="M84 96c19-7 37-8 54 0 18 9 28 15 49 16 28 2 53-4 72-13 18-9 26-20 48-22 17-2 29 2 30 10 1 10-15 17-33 25-23 10-32 18-59 24-30 6-59 7-87 1-24-5-33-13-52-14-19-1-35-4-35-13 0-6 5-11 13-14Z"/>
+            <path fill="#f47745" d="M78 119c4-1 10 0 10 2s-7 3-12 2c-3-1-2-3 2-4Z"/>
+          </g>
+          <g class="oil-motion" fill="#f47745" visibility="hidden">
+            <path class="oil-puddle"/>
+            <path class="oil-drops"/>
+            <path class="oil-splash"/>
+            <path class="oil-eyes"/>
+            <path class="oil-bubbles" fill="none" stroke="#fff0d3" stroke-width="1.3"/>
+          </g>
+        </svg>
       </div>
       <div class="service-schedules">
         <article>
@@ -307,8 +346,19 @@
           <a class="button secondary" href="resume.html">Read my résumé</a>
           <a class="button secondary" href="assets/james-tucker-branch-resume.pdf" download>Download PDF</a>
         </div>
-        <img class="experience-boat" src="assets/experience-river-boat.webp" width="1080" height="360"
-          alt="A cartoon driver steering an outboard boat to the right through river waves" loading="lazy">
+        <div class="experience-boat">
+          <img src="assets/experience-river-boat.webp" width="1080" height="360"
+            alt="A cartoon driver steering an outboard boat to the right through river waves" loading="lazy">
+          <svg class="experience-fishing" viewBox="0 0 480 160" aria-hidden="true" hidden>
+            <path class="fishing-line"/>
+            <path class="fishing-rod"/>
+            <circle class="fishing-float" r="2.2"/>
+            <g class="fishing-fish" visibility="hidden">
+              <path d="M0 0c4-6 12-6 16-1l5-4v10l-5-4C12 6 4 6 0 0Z"/>
+              <circle cx="4" cy="-1" r="1"/>
+            </g>
+          </svg>
+        </div>
       </div>
     </section>
 

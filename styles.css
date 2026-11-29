@@ -180,6 +180,26 @@ h3 { margin-bottom: .55rem; font-size: 1.2rem; }
 .service-section-intro .button { margin-top: 1rem; }
 .service-oil,
 .service-spark-plug { display: block; width: min(100%, 23rem); height: auto; margin-top: 1.25rem; }
+.service-spark-plug { position: relative; }
+.service-spark-plug img { display: block; width: 100%; height: auto; }
+.spark-plug-flicker {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spark-plug-flicker { animation: spark-plug-flicker 4.5s steps(1, end) .54s infinite; }
+}
+@keyframes spark-plug-flicker {
+  0% { opacity: 1; }
+  2.9% { opacity: .4; }
+  4.2% { opacity: .85; }
+  5.7% { opacity: .35; }
+  7.6%, 100% { opacity: 0; }
+}
 .service-rates { margin: 0; }
 .service-rates > div,
 .service-schedules > article {
@@ -265,10 +285,19 @@ h3 { margin-bottom: .55rem; font-size: 1.2rem; }
 .experience-boat {
   display: block;
   width: min(97%, 29rem);
-  height: auto;
+  position: relative;
   margin: 1.75rem 0 0 auto;
   transform: translateY(calc(24.5% + 10px));
 }
+.experience-boat img { display: block; width: 100%; height: auto; }
+.experience-fishing { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.experience-fishing[hidden] { display: none; }
+.fishing-line, .fishing-rod { fill: none; stroke-linecap: round; }
+.fishing-line { stroke: #455b71; stroke-width: 1; }
+.fishing-rod { stroke: var(--text); stroke-width: 2; }
+.fishing-float, .fishing-fish path { fill: var(--accent); stroke: var(--text); stroke-width: 1; }
+.fishing-fish circle { fill: var(--text); }
+.fishing-scroll-enabled #contact { min-height: 100svh; }
 @media (min-width: 62rem) {
   .experience .wrap { position: relative; padding-bottom: clamp(2.5rem, 6vw, 4.75rem); }
   .experience-boat {
