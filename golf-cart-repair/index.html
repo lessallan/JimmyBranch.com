@@ -14,8 +14,9 @@
   <meta property="og:image" content="https://jimmybranch.com/assets/golf-cart-hero.webp">
   <meta property="og:image:alt" content="Red Club Car golf cart parked near colorful street murals">
   <link rel="stylesheet" href="../brand.css">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=mobile-nav">
   <script src="../analytics.js" defer></script>
+  <script src="../navigation.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,7 +50,14 @@
       <a class="wordmark" href="../">
         <img src="../assets/jimmy-can-fix-it-header.svg" alt="Jimmy Can Fix It" width="587" height="198">
       </a>
-      <div class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav-links">
+        <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="nav-open-icon" d="M3 6h18M3 12h18M3 18h18"/>
+          <path class="nav-close-icon" d="m6 6 12 12M18 6 6 18"/>
+        </svg>
+        Menu
+      </button>
+      <div class="nav-links" id="main-nav-links">
         <a href="../#services">All services</a>
         <a href="../small-engine-repair/">Small engine repair</a>
         <a href="../golf-cart-road-guide/">Golf cart &amp; LSV road rules</a>
