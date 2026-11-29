@@ -29,7 +29,20 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .repair-request .primary:focus-visible { outline-color: var(--cream, #fbf4e6); }
 .repair-request .section { padding-block: clamp(2.5rem, 7vw, 5rem); }
 .repair-request p { max-width: 42rem; }
-.repair-request .repair-contact { margin-top: 1.5rem; font-size: 1.0625rem; }
+.repair-request .repair-contact { position: relative; margin-top: 1.5rem; font-size: 1.0625rem; }
+.repair-contact-arrow {
+  display: none;
+  position: absolute;
+  pointer-events: none;
+  width: 18.75rem;
+  left: calc(100% + 2.5rem);
+  bottom: -1.25rem;
+}
+.show-contact-arrow .repair-contact-arrow { display: block; }
+@media (max-width: 68rem) {
+  .show-contact-arrow .repair-contact { padding-top: 3rem; }
+  .repair-contact-arrow { width: 5.5rem; left: auto; right: 0; top: 0; bottom: auto; }
+}
 .repair-thanks { min-height: 65vh; }
 .repair-thanks .wrap { position: relative; }
 .repair-thanks h1 { max-width: 16ch; }
