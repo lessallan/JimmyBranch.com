@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="styles.css">
   <script src="golf-cart-guide.js" defer></script>
+  <script src="tire-waddle.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -240,8 +241,24 @@
     <section class="wrap section ruled-section other-services" aria-labelledby="other-services-title">
       <h2 id="other-services-title">Other services</h2>
       <div class="services">
-        <img class="walking-tire-family" src="assets/walking-tire-family.webp" width="960" height="320"
-          alt="Four cartoon golf cart tires walking in single file on lug nuts" loading="lazy">
+        <svg class="walking-tire-family" viewBox="0 0 960 320" width="960" height="320"
+          role="img" aria-label="Four cartoon golf cart tires walking in single file on lug nuts">
+          <defs>
+            <image id="tire-family-art" href="assets/walking-tire-family.webp" width="960" height="320"/>
+          </defs>
+          <g class="walking-tire" data-pivot="79">
+            <svg x="0" width="206" height="320" viewBox="0 0 206 320"><use href="#tire-family-art"/></svg>
+          </g>
+          <g class="walking-tire" data-pivot="284">
+            <svg x="206" width="207" height="320" viewBox="206 0 207 320"><use href="#tire-family-art"/></svg>
+          </g>
+          <g class="walking-tire" data-pivot="501">
+            <svg x="413" width="238" height="320" viewBox="413 0 238 320"><use href="#tire-family-art"/></svg>
+          </g>
+          <g class="walking-tire" data-pivot="747">
+            <svg x="651" width="309" height="320" viewBox="651 0 309 320"><use href="#tire-family-art"/></svg>
+          </g>
+        </svg>
         <article>
           <h3>Trailer maintenance</h3>
           <p>Trailer welding, wheel bearing service, leaf spring replacement, and electrical repairs for wiring and lights.</p>
