@@ -231,7 +231,9 @@ h3 { margin-bottom: .55rem; font-size: 1.2rem; }
   pointer-events: none;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .spark-plug-flicker { animation: spark-plug-flicker 4.5s steps(1, end) .54s infinite; }
+  .service-spark-plug.has-entered .spark-plug-flicker {
+    animation: spark-plug-flicker 4.5s steps(1, end) infinite;
+  }
 }
 @keyframes spark-plug-flicker {
   0% { opacity: 1; }
@@ -400,8 +402,7 @@ h3 { margin-bottom: .55rem; font-size: 1.2rem; }
 .fishing-line, .fishing-rod { fill: none; stroke-linecap: round; }
 .fishing-line { stroke: #455b71; stroke-width: 1; }
 .fishing-rod { stroke: var(--text); stroke-width: 2; }
-.fishing-float, .fishing-fish path { fill: var(--accent); stroke: var(--text); stroke-width: 1; }
-.fishing-fish circle { fill: var(--text); }
+.fishing-float { fill: var(--accent); stroke: var(--text); stroke-width: 1; }
 .fishing-scroll-enabled #contact { min-height: 100svh; }
 @media (min-width: 62rem) {
   .experience .wrap { position: relative; padding-bottom: clamp(2.5rem, 6vw, 4.75rem); }

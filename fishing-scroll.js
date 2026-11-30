@@ -67,7 +67,8 @@
     line.setAttribute('d', `M ${tipX} ${tipY} Q ${(tipX + endX) / 2 + 8} ${endY - 8} ${endX} ${endY}`);
     const showingFish = atTop && lift > .08;
     fish.setAttribute('visibility', showingFish ? 'visible' : 'hidden');
-    fish.setAttribute('transform', `translate(${endX},${endY}) rotate(${24 + 18 * Math.sin(lift * 9) * (1 - lift)})`);
+    const fishAngle = 12 + 18 * Math.sin(lift * 9) * (1 - lift);
+    fish.setAttribute('transform', `translate(${endX},${endY}) rotate(${fishAngle}) scale(2)`);
     float.setAttribute('visibility', showingFish ? 'hidden' : 'visible');
     float.setAttribute('cx', endX);
     float.setAttribute('cy', endY);
