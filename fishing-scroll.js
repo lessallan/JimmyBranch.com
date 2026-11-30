@@ -38,7 +38,7 @@
     const boatTop = bounds.top + bounds.height * .38;
     const viewportHeight = document.documentElement.clientHeight;
     const progress = clamp(1 - boatTop / viewportHeight);
-    const catchZone = Math.min(72, viewportHeight * .1);
+    const catchZone = viewportHeight * .15;
     const atTop = boatTop <= catchZone && boatTop >= -bounds.height * .26 && !payingOut;
     if (atTop) catchStart ??= now;
     else catchStart = null;
@@ -68,7 +68,7 @@
     const showingFish = atTop && lift > .08;
     fish.setAttribute('visibility', showingFish ? 'visible' : 'hidden');
     const fishAngle = 12 + 18 * Math.sin(lift * 9) * (1 - lift);
-    fish.setAttribute('transform', `translate(${endX},${endY}) rotate(${fishAngle}) scale(2)`);
+    fish.setAttribute('transform', `translate(${endX},${endY}) rotate(${fishAngle}) scale(1.25)`);
     float.setAttribute('visibility', showingFish ? 'hidden' : 'visible');
     float.setAttribute('cx', endX);
     float.setAttribute('cy', endY);
