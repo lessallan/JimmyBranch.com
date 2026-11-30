@@ -8,6 +8,12 @@
   const float = overlay.querySelector('.fishing-float');
   const fish = overlay.querySelector('.fishing-fish');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const firstSwell = new IntersectionObserver(entries => {
+    if (reducedMotion.matches || !entries.some(entry => entry.isIntersecting)) return;
+    boat.classList.add('is-first-swell');
+    firstSwell.disconnect();
+  }, { rootMargin: '0px 0px -64px 0px', threshold: .7 });
+  firstSwell.observe(boat);
   const clamp = value => Math.min(1, Math.max(0, value));
   const mix = (start, end, amount) => start + (end - start) * amount;
   const ease = value => (1 - Math.cos(Math.PI * clamp(value))) / 2;
