@@ -38,7 +38,10 @@
     const boatTop = bounds.top + bounds.height * .38;
     const viewportHeight = document.documentElement.clientHeight;
     const progress = clamp(1 - boatTop / viewportHeight);
-    const catchZone = viewportHeight * .15;
+    // Keep the catch reachable even when the shorter contact panel limits scrolling.
+    const remainingScroll = document.documentElement.scrollHeight - viewportHeight - scrollY;
+    const catchZone = Math.max(viewportHeight * (window.innerWidth <= 900 ? .62 : .42),
+      boatTop - remainingScroll + bounds.height * .35);
     const atTop = boatTop <= catchZone && boatTop >= -bounds.height * .26 && !payingOut;
     if (atTop) catchStart ??= now;
     else catchStart = null;
