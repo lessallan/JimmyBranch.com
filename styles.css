@@ -470,3 +470,10 @@ footer { color: var(--ink); padding-block: 1.2rem; border-top: 1px solid var(--l
 }
 
 .bow-angler { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+
+@media (min-width:901px) {
+  .experience-boat { z-index:1; pointer-events:none; }
+  .experience-fishing { overflow:visible; }
+  .desktop-catch-active .catchable-school-tuna { visibility:hidden; }
+  .desktop-catch-active .fishing-line { stroke:#889eaa; }
+}
