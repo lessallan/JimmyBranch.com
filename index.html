@@ -16,7 +16,7 @@
   <script src="analytics.js" defer></script>
   <script src="navigation.js" defer></script>
   <link rel="stylesheet" href="brand.css?v=home-buttons">
-  <link rel="stylesheet" href="styles.css?v=reef-school-1">
+  <link rel="stylesheet" href="styles.css?v=contact-layout-2">
   <script src="golf-cart-guide.js?v=equipment-models" defer></script>
   <script src="fishing-scroll.js?v=reef-catch-1" defer></script>
   <script src="oil-scroll.js" defer></script>
@@ -426,8 +426,18 @@
           <svg class="repair-contact-arrow" aria-hidden="true" viewBox="0 0 300 153">
             <path d="M284 13C249 78 165 113 55 113V99L10 124L55 149V135C180 135 273 83 284 13Z" fill="#e83e37" stroke="#ffecc9" stroke-width="3" stroke-linejoin="round"/>
           </svg>
-          Other ways to reach Jimmy · <a href="tel:+18508900494">850-890-0494</a> · <a href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a> · <a href="assets/jimmy-branch.vcf" download>Save contact</a>
+          Other ways to reach Jimmy · <span class="contact-pair"><a href="tel:+18508900494">850-890-0494</a> · <a href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a><svg class="pair-arrow" aria-hidden="true" viewBox="0 0 320 58" preserveAspectRatio="none"><path d="M337 7C353 43 279 49 232 46L88 42Q55 41 56 17 M228 46Q206 44 209 17"/><path fill="#ffce86" stroke="none" d="M56 2l-12 19 12-4 11 6z M210 2l-13 18 12-3 10 7z"/></svg></span> · <a href="assets/jimmy-branch.vcf" download>Save contact</a>
         </p>
+        <div class="phone-contacts">
+          <a class="phone-save" href="assets/jimmy-branch.vcf" download>Save contact</a>
+          <p>Other ways to reach Jimmy</p>
+          <div class="phone-contact-links">
+            <a class="phone-call" href="tel:+18508900494">850-890-0494</a>
+            
+            <a class="phone-email" href="mailto:jbranch1220@gmail.com">jbranch1220@gmail.com</a>
+            <svg class="phone-cue" aria-hidden="true" viewBox="0 0 115 28"><path d="M110 24C73 23 42 17 12 6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M3 3 20 2l-6 6-3 7Z" fill="currentColor"/></svg>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -440,6 +450,12 @@
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       contactSection.classList.add("show-contact-arrow");
     });
+
+    let previousScroll = window.scrollY;
+    window.addEventListener("scroll", () => {
+      if (window.scrollY < previousScroll) contactSection.classList.remove("show-contact-arrow");
+      previousScroll = window.scrollY;
+    }, { passive: true });
 
     const contactObserver = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) contactSection.classList.remove("show-contact-arrow");
